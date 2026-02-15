@@ -1,0 +1,19 @@
+div{
+    text-align: center;
+    background-color: rgb(141, 218, 218);
+    border: blue 5px solid;
+    margin:100px 150px;
+    font-size: 50px;
+    font-style: italic;
+}
+a{
+    font-size: 20px;
+    margin-left:700px;
+}
+button{
+    font-size:40px;
+    border:solid black 3px;
+    background-color: orange;
+        font-style: italic;
+
+}
